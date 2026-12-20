@@ -1,6 +1,10 @@
 <div align="center">
 
-<img src="assets/banner.jpg" alt="Aryan Rai — Aspiring User Experience Engineer" width="100%" />
+<img src="assets/banner-retro.jpg" alt="Aryan Rai — Aspiring User Experience Engineer" width="100%" />
+
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=2600&pause=900&color=00E5FF&center=true&vCenter=true&width=700&lines=Aspiring+User+Experience+Engineer;Design+%C2%B7+Code+%C2%B7+Create+%C2%B7+Iterate;Building+interactive+web+experiences" alt="Typing intro" />
+
+<img src="https://komarev.com/ghpvc/?username=aary4nn&label=Profile%20views&color=ff2e9a&style=flat" alt="Profile views" />
 
 ### BCA (AI & ML) student · Aspiring User Experience Engineer (UXE) · Bhopal, India
 
@@ -66,6 +70,8 @@ Rent record-keeping app.
 ---
 
 <div align="center">
+
+<img src="https://github-profile-trophy.vercel.app/?username=aary4nn&theme=tokyonight&no-frame=true&no-bg=true&column=6" alt="GitHub trophies" />
 
 **LET'S BUILD SOMETHING UNEXPECTED.**
 
