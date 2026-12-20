@@ -1,8 +1,37 @@
-# Hi, I'm Aryan 👋
+<div align="center">
 
-**BCA (AI & ML) student · Aspiring User Experience Engineer (UXE) · Bhopal, India**
+<img src="assets/banner.jpg" alt="Aryan Rai — Aspiring User Experience Engineer" width="100%" />
+
+### BCA (AI & ML) student · Aspiring User Experience Engineer (UXE) · Bhopal, India
 
 I build interactive web experiences and care about how they look, feel and work for the user.
+
+<a href="https://www.linkedin.com/in/aarynn-rai"><img src="https://img.shields.io/badge/LinkedIn-aarynn--rai-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+<a href="https://github.com/aary4nn"><img src="https://img.shields.io/badge/GitHub-aary4nn-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
+
+</div>
+
+## About me
+
+- Studying **BCA (AI & ML)** at Scope Global Skills University, Bhopal — graduating 2028
+- Aiming for **User Experience Engineer (UXE)** roles: UI/UX design + frontend code + user understanding
+- Currently learning **HTML, CSS, JavaScript, UI/UX design and Figma basics**
+- Building portfolio projects and looking for paid frontend / UI-UX internship and part-time work
+
+## Tech stack
+
+<div align="center">
+
+<img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" alt="HTML5" />
+<img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" alt="CSS3" />
+<img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript" />
+<img src="https://img.shields.io/badge/Figma-F24E1E?style=for-the-badge&logo=figma&logoColor=white" alt="Figma" />
+<img src="https://img.shields.io/badge/Canva-00C4CC?style=for-the-badge&logo=canva&logoColor=white" alt="Canva" />
+<img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git" />
+<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
+<img src="https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white" alt="Vercel" />
+
+</div>
 
 ## Featured projects
 
@@ -20,11 +49,21 @@ Control 3D particles using hand gestures.
 ### [Rent Record](https://github.com/aary4nn/Rent-Record)
 Rent record-keeping app.
 
-## Currently learning
-- HTML, CSS and JavaScript
-- UI/UX design and Figma basics
-- Building portfolio projects toward UXE
+## GitHub analytics
 
-## Connect
-- LinkedIn: [aarynn-rai](https://www.linkedin.com/in/aarynn-rai)
-- GitHub: [@aary4nn](https://github.com/aary4nn)
+<div align="center">
+
+<img src="https://github-readme-stats.vercel.app/api?username=aary4nn&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117" alt="Aryan's GitHub stats" height="165" />
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=aary4nn&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117" alt="Top languages" height="165" />
+
+<img src="https://streak-stats.demolab.com?user=aary4nn&theme=tokyonight&hide_border=true&background=0D1117" alt="GitHub streak" />
+
+</div>
+
+---
+
+<div align="center">
+
+**Design · Code · Create · Iterate**
+
+</div>
