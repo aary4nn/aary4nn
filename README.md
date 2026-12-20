@@ -11,14 +11,16 @@ I build interactive web experiences and care about how they look, feel and work 
 
 </div>
 
-## About me
+## ARYAN.EXE
+
+### THE HUMAN BEHIND THE PIXELS
 
 - Studying **BCA (AI & ML)** at Scope Global Skills University, Bhopal — graduating 2028
 - Aiming for **User Experience Engineer (UXE)** roles: UI/UX design + frontend code + user understanding
 - Currently learning **HTML, CSS, JavaScript, UI/UX design and Figma basics**
 - Building portfolio projects and looking for paid frontend / UI-UX internship and part-time work
 
-## Tech stack
+### MY CREATIVE WEAPONRY
 
 <div align="center">
 
@@ -33,7 +35,7 @@ I build interactive web experiences and care about how they look, feel and work 
 
 </div>
 
-## Featured projects
+### SELECTED BUILDS
 
 ### [Olist Insights Dashboard](https://github.com/aary4nn/olist-insights-dashboard)
 E-commerce sales dashboard from verified SQL exports — **R$ 15.42M delivered revenue, 96,478 orders, 93,358 customers**.  
@@ -49,7 +51,7 @@ Control 3D particles using hand gestures.
 ### [Rent Record](https://github.com/aary4nn/Rent-Record)
 Rent record-keeping app.
 
-## GitHub analytics
+### SYSTEM TELEMETRY
 
 <div align="center">
 
@@ -58,12 +60,16 @@ Rent record-keeping app.
 
 <img src="https://streak-stats.demolab.com?user=aary4nn&theme=tokyonight&hide_border=true&background=0D1117" alt="GitHub streak" />
 
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=aary4nn&theme=tokyo-night&hide_border=true&bg_color=0D1117&color=00E5FF&line=00E5FF&point=FFFFFF" alt="Contribution activity graph" width="100%" />
+
 </div>
 
 ---
 
 <div align="center">
 
-**Design · Code · Create · Iterate**
+**LET'S BUILD SOMETHING UNEXPECTED.**
+
+Design · Code · Create · Iterate
 
 </div>
