@@ -55,6 +55,10 @@ Control 3D particles using hand gestures.
 ### [Rent Record](https://github.com/aary4nn/Rent-Record)
 Rent record-keeping app.
 
+### PIXEL STUDIO
+
+<img src="assets/pixel-studio.jpg" alt="ARYAN.EXE pixel studio" width="100%" />
+
 ### SYSTEM TELEMETRY
 
 <div align="center">
@@ -70,8 +74,6 @@ Rent record-keeping app.
 ---
 
 <div align="center">
-
-<img src="https://github-profile-trophy.vercel.app/?username=aary4nn&theme=tokyonight&no-frame=true&no-bg=true&column=6" alt="GitHub trophies" />
 
 **LET'S BUILD SOMETHING UNEXPECTED.**
 
