@@ -60,7 +60,6 @@ Rent record-keeping app.
 
 <img src="https://streak-stats.demolab.com?user=aary4nn&theme=tokyonight&hide_border=true&background=0D1117" alt="GitHub streak" />
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=aary4nn&theme=tokyo-night&hide_border=true&bg_color=0D1117&color=00E5FF&line=00E5FF&point=FFFFFF" alt="Contribution activity graph" width="100%" />
 
 </div>
 
